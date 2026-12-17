@@ -7,7 +7,9 @@ password derivation algorithm and is printed by `-version`. A change to it means
 generated passwords no longer reproduce, and would require a major release plus an explicit
 migration note.
 
-## [Unreleased]
+## [1.5.2] - 2026-12-17
+
+Passwords are unchanged. This release only rebuilds the binaries with Go 1.27.5.
 
 ### Security
 - CI and the release workflow use Go 1.27.5 instead of 1.27.4, which fixes
