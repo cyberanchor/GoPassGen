@@ -21,10 +21,10 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          - { os: ubuntu-latest, go: '1.27.4', experimental: false }
+          - { os: ubuntu-latest, go: '1.27.5', experimental: false }
           # go.mod needs Go 1.26: the latest patch of that line.
           - { os: ubuntu-latest, go: '1.26.11', experimental: false }
-          - { os: macos-latest, go: '1.27.4', experimental: true }
+          - { os: macos-latest, go: '1.27.5', experimental: true }
     steps:
       - name: Check out source
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
@@ -53,7 +53,7 @@ jobs:
       - name: Set up Go
         uses: actions/setup-go@d8cbb8045d7f43706b9177cceb36c1f91a6644d5 # v7.1.0
         with:
-          go-version: '1.27.4'
+          go-version: '1.27.5'
           check-latest: false
           cache: false
 

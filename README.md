@@ -272,7 +272,7 @@ Still present, because Go has no supported way to remove it: the standard build-
 
 ```console
 $ go version -m gopassgen
-gopassgen: go1.27.4
+gopassgen: go1.27.5
         path    github.com/cyberanchor/GoPassGen/cmd/gopassgen
         dep     golang.org/x/text       v0.44.0
         build   -trimpath=true

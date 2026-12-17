@@ -7,6 +7,16 @@ password derivation algorithm and is printed by `-version`. A change to it means
 generated passwords no longer reproduce, and would require a major release plus an explicit
 migration note.
 
+## [Unreleased]
+
+### Security
+- CI and the release workflow use Go 1.27.5 instead of 1.27.4, which fixes
+  [GO-2026-7038](https://pkg.go.dev/vuln/GO-2026-7038) (CVE-2026-97050): excessive memory use
+  from unused JSON errors in `encoding/json` decoding (Go 1.27.0 to 1.27.4; Go 1.26 is not
+  affected). govulncheck reaches the package through `log/slog`'s text handler in
+  `internal/logx`, which only encodes; GoPassGen never decodes JSON. The 1.5.1 binaries were
+  built with Go 1.27.4.
+
 ## [1.5.1] - 2026-11-19
 
 ### Security
